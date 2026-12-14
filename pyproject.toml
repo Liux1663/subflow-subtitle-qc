@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subflow-subtitle-qc"
+version = "1.0.0"
+description = "Zero-dependency Netflix CPS subtitle quality checker, auto line-wrapper, and 9:16/16:9 FFmpeg ASS exporter."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "PulseData Labs" }]
+keywords = ["subtitle", "srt", "vtt", "ass", "ffmpeg", "tiktok", "youtube-shorts", "localization", "cps"]
+
+[project.scripts]
+subflow-qc = "subflow_qc:main"
+
+[tool.setuptools]
+py-modules = ["subflow_qc"]
